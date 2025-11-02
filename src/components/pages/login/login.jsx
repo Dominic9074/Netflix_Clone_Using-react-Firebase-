@@ -1,6 +1,6 @@
 import React from 'react'
 import "./login.css"
-import Logo from "../../../assets/Logo.png"
+import Logo from "../../../assets/logo.png"
 import { useState } from 'react'
 import {login,signup} from '../../../firebase'
 import netflix_spinner from "../../../assets/netflix_spinner.gif"
