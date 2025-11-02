@@ -1,0 +1,67 @@
+.Title_card h2 {
+  padding-left: 40px;
+}
+
+.card_list {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  padding-left: 40px;
+  padding-right: 40px;
+  scroll-padding-left: 40px;
+  scroll-padding-right: 40px;
+}
+
+.card_list::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 auto;
+  scroll-snap-align: start; /* This is correct for all cards... */
+  position: relative;
+  color: white;
+}
+
+/*
+  KEY FIX 3 (The most important part!):
+  Select ONLY the last card in the list
+  and tell it to snap to the END.
+*/
+.card:last-child {
+  scroll-snap-align: end;
+}
+
+
+/* --- All your other styles are good --- */
+
+.card p {
+  position: absolute;
+  bottom: 15px;
+  margin-left: 15px;
+  width: 100%;
+}
+
+.card img {
+  width: 280px;
+}
+
+@media (max-width: 550px) {
+    .Title_card h2 {
+        padding-left: 20px;
+        font-size: 18px;
+    }
+    
+    .card_list {
+        padding-left: 20px;
+        padding-right: 20px;
+        scroll-padding-left: 20px;
+        scroll-padding-right: 20px;
+    }
+    
+    .card img {
+        width: 200px;
+    }
+}
